@@ -1,0 +1,84 @@
+{
+  "models": [
+    "A",
+    "B"
+  ],
+  "tasks": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "records": [
+    {
+      "model": "A",
+      "phase": "warmup",
+      "task": "W1",
+      "status": "wrong",
+      "ms": 280
+    },
+    {
+      "model": "A",
+      "phase": "measure",
+      "task": "T1",
+      "status": "correct",
+      "ms": 0
+    },
+    {
+      "model": "A",
+      "phase": "measure",
+      "task": "T2",
+      "status": "correct",
+      "ms": null
+    },
+    {
+      "model": "A",
+      "phase": "measure",
+      "task": "T3",
+      "status": "wrong",
+      "ms": 110
+    },
+    {
+      "model": "A",
+      "phase": "measure",
+      "task": "T4",
+      "status": "correct",
+      "ms": 100
+    },
+    {
+      "model": "B",
+      "phase": "warmup",
+      "task": "W1",
+      "status": "correct",
+      "ms": 280
+    },
+    {
+      "model": "B",
+      "phase": "measure",
+      "task": "T1",
+      "status": "correct",
+      "ms": 80
+    },
+    {
+      "model": "B",
+      "phase": "measure",
+      "task": "T2",
+      "status": "correct",
+      "ms": 60
+    },
+    {
+      "model": "B",
+      "phase": "measure",
+      "task": "T3",
+      "status": "correct",
+      "ms": 120
+    },
+    {
+      "model": "B",
+      "phase": "measure",
+      "task": "T4",
+      "status": "wrong",
+      "ms": 100
+    }
+  ]
+}
