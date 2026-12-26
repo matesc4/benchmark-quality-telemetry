@@ -1,4 +1,4 @@
-"""Audit synthetic benchmark coverage. Synthetische Messreihen prüfen."""
+"""Audit benchmark coverage. Messreihen prüfen."""
 
 import argparse
 import json
@@ -103,4 +103,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding='utf-8')
     sys.exit(main())

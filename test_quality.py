@@ -17,6 +17,18 @@ def fixture(name):
 
 
 class Cases(unittest.TestCase):
+    def test_local_measurements_and_deliberate_omission(self):
+        from measure import audit_input
+        raw = json.loads((ROOT / "evidence/raw.json").read_text("utf8"))
+        full = json.loads((ROOT / "evidence/full.json").read_text("utf8"))
+        self.assertEqual(full, audit_input(raw))
+        self.assertEqual(analyze(full)["leaders"], ["Count", "Lines"])
+        partial = fixture("local")
+        self.assertEqual(partial, audit_input(raw, omit_last=True))
+        report = analyze(partial)
+        self.assertEqual(report["results"][0]["missing"], ["T4"])
+        self.assertEqual(report["leaders"], [])
+
     def test_outage_is_not_wrong(self):
         report = analyze(fixture("outage"))
         a = report["results"][0]

@@ -1,0 +1,138 @@
+{
+  "python": "3.13.14",
+  "implementation": "CPython",
+  "os": "Windows",
+  "release": "11",
+  "arch": "AMD64",
+  "timer": "perf_counter_ns",
+  "repeats": 5,
+  "lines": {
+    "Warm": 10000,
+    "T1": 40000,
+    "T2": 80000,
+    "T3": 120000,
+    "T4": 160000
+  },
+  "rows": [
+    {
+      "model": "Count",
+      "task": "Warm",
+      "elapsed_ns": 345800,
+      "values": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ]
+    },
+    {
+      "model": "Lines",
+      "task": "Warm",
+      "elapsed_ns": 2413700,
+      "values": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ]
+    },
+    {
+      "model": "Lines",
+      "task": "T1",
+      "elapsed_ns": 10301500,
+      "values": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "model": "Count",
+      "task": "T1",
+      "elapsed_ns": 1432500,
+      "values": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "model": "Count",
+      "task": "T2",
+      "elapsed_ns": 2834500,
+      "values": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ]
+    },
+    {
+      "model": "Lines",
+      "task": "T2",
+      "elapsed_ns": 23599800,
+      "values": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ]
+    },
+    {
+      "model": "Lines",
+      "task": "T3",
+      "elapsed_ns": 37722400,
+      "values": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ]
+    },
+    {
+      "model": "Count",
+      "task": "T3",
+      "elapsed_ns": 4249100,
+      "values": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ]
+    },
+    {
+      "model": "Count",
+      "task": "T4",
+      "elapsed_ns": 5762500,
+      "values": [
+        16000,
+        16000,
+        16000,
+        16000,
+        16000
+      ]
+    },
+    {
+      "model": "Lines",
+      "task": "T4",
+      "elapsed_ns": 51221300,
+      "values": [
+        16000,
+        16000,
+        16000,
+        16000,
+        16000
+      ]
+    }
+  ]
+}
