@@ -65,3 +65,7 @@ Kennungen folgen `[A-Za-z][A-Za-z0-9_-]{0,23}`. Verwende für eigene UTF-8-JSON-
 Nur das Logbeispiel verwendet lokal gemessene Zeiten. Die übrigen fünf Fälle sind synthetisch. Einzelne Läufe schwanken. Die Messung erlaubt keine Rückschlüsse auf Modellleistung oder statistische Signifikanz.
 
 [GitHub Actions](https://github.com/matesc4/benchmark-quality-telemetry/actions/workflows/ci.yml) vergleicht für jeden Fall und beide Sprachen den JSON-Bericht der CLI mit der Browserauswertung und prüft die sichtbaren Ergebnisse. Für den separaten [Browsertest](browser_checks.py) nach der Installation von `playwright==1.55.0` zuerst `python -m playwright install chromium`, dann `python browser_checks.py` ausführen.
+
+## Ergänzende Arbeitsprobe
+
+[Modellvergleich nach 101 Antworten fortsetzen](https://github.com/matesc4/github-showcase/blob/main/operations/benchmark/README.de.md). Die separate SQLite-Übung prüft vor dem Ergänzen die ursprünglichen Datensätze. Antworten und Zeitwerte sind synthetisch.

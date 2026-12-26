@@ -65,3 +65,7 @@ IDs match `[A-Za-z][A-Za-z0-9_-]{0,23}`. Use the CLI for custom UTF-8 JSON. The 
 Only the log example uses local timings. The other five cases are synthetic. Individual runs vary. These measurements cannot establish model performance or statistical significance.
 
 [GitHub Actions](https://github.com/matesc4/benchmark-quality-telemetry/actions/workflows/ci.yml) compares the CLI JSON report with the browser calculation for each case in both languages and checks the visible results. For the separate [browser test](browser_checks.py), install `playwright==1.55.0`, then run `python -m playwright install chromium` and `python browser_checks.py`.
+
+## Related lab
+
+[Resume a benchmark after 101 responses](https://github.com/matesc4/github-showcase/blob/main/operations/benchmark/README.md). This separate SQLite exercise checks the original records before filling gaps. It uses synthetic responses and times.
